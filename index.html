@@ -1,112 +1,95 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>あきま工房 (Akima Koubou) | サポートとプライバシー</title>
-    <meta name="description" content="あきま工房（Akima Koubou）が提供する無料アプリの公式サポートサイト。使い方、FAQ、プライバシーポリシー、お問い合わせ情報を掲載。" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container row between center-v">
-        <a class="brand" href="./"><span>あきま工房</span> Akima Koubou</a>
-        <nav class="nav">
-          <a href="#apps">アプリ</a>
-          <a href="#support">サポート</a>
-          <a href="#privacy">プライバシー</a>
-          <a href="#contact">お問い合わせ</a>
-        </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>あきま工房 | アプリ開発・3Dプリント・レーザー加工</title>
+  <meta name="description" content="あきま工房の公式サイト。スマートフォンアプリ、3Dプリンターを使った立体造形、木に刻むレーザー加工の制作事例とアプリサポートをご紹介します。">
+  <script>
+    // Preserve bookmarks from the original support homepage.
+    if (['#privacy', '#apps', '#support'].includes(location.hash)) {
+      location.replace('support.html' + location.hash);
+    }
+  </script>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/studio.css">
+  <script src="assets/studio.js" defer></script>
+</head>
+<body id="top">
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12H20M12 4V20"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">本文へ</a>
+<header class="mast" id="mast">
+  <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="49" height="47"><span>あきま工房<small>AKIMA KOUBOU</small></span></a>
+  <button id="menu" class="menu" aria-expanded="false" aria-controls="navigation" aria-label="メニューを開く"><span></span><span></span></button>
+  <nav id="navigation" aria-label="メインメニュー">
+    <a href="#about">工房について</a><a href="#services">事業内容</a><a href="#works">制作実績</a><a href="support.html">アプリサポート</a>
+    <a class="contact-link" href="#contact"><svg><use href="#mail"/></svg>お問い合わせ</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-label="あきま工房の作品" aria-roledescription="カルーセル" data-slide="0">
+    <div class="glints" aria-hidden="true"></div>
+    <div class="stage">
+      <div class="intro" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow" lang="en">Digital &amp; Craft Studio</p>
+        <h1><span>想像を、</span><span>かたちに<span class="period">。</span></span></h1>
+        <p class="lead">アプリ開発、3Dプリント、レーザー加工。<br>デジタルと手仕事をつなぐ、あきま工房です。</p>
       </div>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="container">
-          <h1 class="glow">あきま工房 サポート</h1>
-          <p>Apple App Store / Google Play に掲載中（申請中を含む）の無料アプリのための公式サポートページです。各アプリの使い方、FAQ、プライバシーポリシー、連絡先をご案内します。</p>
-        </div>
-      </section>
-
-      <section id="apps" class="section">
-        <div class="container">
-          <h2 class="section-title glow">アプリ一覧</h2>
-          <div class="grid">
-            <a class="card" href="apps/nyanko-tarot.html">
-              <h3>にゃんこタロット</h3>
-              <p>かわいい猫とタロットで毎日を占う、娯楽向けの占いアプリ。</p>
-              <span class="chip">無料</span>
-            </a>
-            <a class="card" href="apps/omikuji.html">
-              <h3>八雲の神託おみくじ</h3>
-              <p>八つの運勢を占い、神託と本日のしるしを楽しめるおみくじアプリ。</p>
-              <span class="chip">無料</span>
-            </a>
-            <a class="card" href="apps/emoji-tap.html">
-              <h3>絵文字タップゲーム</h3>
-              <p>光る絵文字をタップしてスコアを競うシンプルな反射神経ゲーム。</p>
-              <span class="chip">無料</span>
-            </a>
-            <a class="card" href="apps/cosmic-commerce.html">
-              <h3>宇宙通販アプリ</h3>
-              <p>宇宙をテーマにしたグッズを眺めて楽しむ、エンタメ性の高いカタログ風アプリ。</p>
-              <span class="chip">無料</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="support" class="section">
-        <div class="container">
-          <h2 class="section-title glow">サポート方針</h2>
-          <ul class="list">
-            <li>アプリはすべて基本無料・課金なしでご利用いただけます。</li>
-            <li>動作環境の目安：iOS 15 以降 / Android 8.0 以降。</li>
-            <li>アクセシビリティ配慮（フォントサイズ・コントラスト）に順次対応しています。</li>
-            <li>不具合報告や改善のご要望は、各アプリページのお問い合わせからご連絡ください。</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="privacy" class="section">
-        <div class="container">
-          <h2 class="section-title glow">プライバシー概要</h2>
-          <div class="card">
-            <p>当サイト掲載アプリは、広告配信のため <strong>Google AdMob（Google Mobile Ads SDK）</strong> を利用します。これに伴い、端末の広告識別子（IDFA/AAID）や IP アドレス、アプリ内の簡易イベント情報等が広告目的で処理される場合があります。開発者が氏名・メールなどの個人を特定できる情報をアプリから送信することはありません。</p>
-            <p>パーソナライズド広告は、OS の広告設定（iOS の「App にトラッキングしないよう要求」、Android の「広告のパーソナライズを無効化」等）や Google の広告設定ページで制御できます。地域により同意管理画面を表示することがあります。</p>
-            <p>詳しくは各アプリページの「プライバシーポリシー」をご確認ください。関連リンク：
-              <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">Google の広告に関するポリシー</a> ／
-              <a href="https://myadcenter.google.com/?hl=ja" target="_blank" rel="noopener">広告のパーソナライズ設定</a>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section">
-        <div class="container">
-          <h2 class="section-title glow">お問い合わせ</h2>
-          <div class="card">
-            <p>サポートメール：
-              <a href="mailto:support@akimakoubou.com">support@akimakoubou.com</a>
-            </p>
-            <p>返信には数営業日いただく場合があります。問題の内容、発生手順、端末名、OS バージョン、アプリのバージョンをご記載ください。</p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container small">
-        <p>© <span id="year"></span> あきま工房 (Akima Koubou)</p>
-        <p class="muted small">本サイトの記載は日本語を正文とし、参考訳として英語その他を追加する場合があります。Apple の「Licensed Application End User License Agreement（標準 EULA）」および Google Play のサービス規約に従います。</p>
+      <div class="still-life">
+        <div class="product active"><img src="assets/studio/hero.webp" srcset="assets/studio/hero-s.webp 940w, assets/studio/hero.webp 2050w" sizes="(max-width: 760px) 100vw, 62vw" alt="にゃんこタロットの画面、金属調の猫の立体造形、木の済印と赤い印影" width="2050" height="1516" fetchpriority="high"></div>
+        <div class="product copper" aria-hidden="true"><img data-src="dogu-cut" alt="銅色に仕上げた土偶の3Dプリント作品"></div>
+        <div class="product wood" aria-hidden="true"><img data-src="seal" alt="木製スタンプと、動物の絵柄が入った済の印影"></div>
       </div>
-    </footer>
-
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-  </body>
-  </html>
+    </div>
+    <div class="hero-base">
+      <a href="#about" class="scroll"><span></span>Scroll</a>
+      <div class="switcher"><span class="num">01</span><div class="bar"><i></i></div><span class="total">03</span>
+        <button class="round back" aria-label="前のスライド"><svg><use href="#chevron"/></svg></button><button class="round next" aria-label="次のスライド"><svg><use href="#chevron"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="wrap about reveal">
+    <div class="heading"><p class="eyebrow">About</p><h2>工房について</h2></div>
+    <div><h3>画面の中にも、<wbr>手のひらの上にも。</h3>
+    <p>カードをめくると現れる、ドット絵の猫。光を受けて表情を変える、立体の猫。木目の上に細い線で描いた、二匹の猫。</p><p>あきま工房は、スマートフォンアプリの開発から、3Dプリント、レーザー加工までを手がける個人の工房です。同じモチーフでも、素材や道具を変えて、ひとつずつ違う表情を探しています。</p>
+      <details class="profile"><summary>工房概要</summary><dl>
+        <dt>屋号</dt><dd>あきま工房（Akima Koubou）</dd>
+        <dt>事業形態</dt><dd>個人事業</dd>
+        <dt>事業内容</dt><dd>スマートフォンアプリの企画・開発、3Dプリントによる立体造形、レーザー加工</dd>
+        <dt>連絡先</dt><dd><a href="mailto:support@akimakoubou.com">support@akimakoubou.com</a></dd>
+      </dl></details></div>
+  </section>
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap section-top reveal"><p class="eyebrow">What we do</p><h2 id="services-title">事業内容</h2></div>
+    <article id="apps" class="service mobile-apps">
+      <div class="visual devices" aria-label="にゃんこタロットの画面"><div class="device rear"><img loading="lazy" src="assets/studio/cards.webp" alt="円形に並んだタロットカード"></div><div class="device fore"><img loading="lazy" src="assets/studio/title.webp" alt="にゃんこタロットのタイトル画面"></div></div>
+      <div class="detail reveal"><p class="kicker">App development</p><h3>アプリ開発</h3><p>猫と一緒にカードを選ぶ「にゃんこタロット」、鳥居をくぐって一日を占う「八雲の神託おみくじ」。指先の動きに合わせて物語が進む、小さな体験を設計しています。</p><a href="#works" data-filter-link="apps">開発したアプリを見る</a></div>
+    </article>
+    <article class="service dark">
+      <div class="visual"><img loading="lazy" src="assets/studio/ram-detail.webp" alt="金属調に塗装した羊の角と、面で構成したもう一つの羊"></div>
+      <div class="detail reveal"><p class="kicker">3D printing</p><h3>3Dプリント</h3><p>角の細かな溝や、光を反射する平らな面。3Dプリンターで出力した立体に色を重ね、金属のような重みや、使い込んだ風合いを表現します。</p><a href="#works" data-filter-link="print">立体作品を見る</a></div>
+    </article>
+    <article class="service timber">
+      <div class="visual"><img loading="lazy" src="assets/studio/laser.webp" alt="木の板にレーザーで刻んだ猫の線画"></div>
+      <div class="detail reveal"><p class="kicker">Laser engraving</p><h3>レーザー加工</h3><p>手描きのようなイラストや小さな文字を、レーザーで木に刻みます。木目と焼き色を生かした絵柄から、紙に押して楽しめるスタンプまで制作しています。</p><a href="#works" data-filter-link="laser">加工した作品を見る</a></div>
+    </article>
+  </section>
+  <section class="wrap works" id="works">
+    <div class="works-head reveal"><div class="heading"><p class="eyebrow">Selected works</p><h2>制作実績</h2></div>
+    <div class="filters" role="group" aria-label="制作分野で絞り込む"><button data-filter="all" aria-pressed="true">すべて</button><button data-filter="apps" aria-pressed="false">アプリ</button><button data-filter="print" aria-pressed="false">3Dプリント</button><button data-filter="laser" aria-pressed="false">レーザー加工</button></div></div>
+    <div id="gallery"></div><p id="count" role="status" class="visually-hidden"></p>
+    <noscript><p>制作事例の一覧を表示するにはJavaScriptを有効にしてください。</p></noscript>
+  </section>
+  <section class="help" id="support"><div class="wrap help-inner">
+    <div><p class="eyebrow">App support</p><h2>アプリサポート</h2><p>使い方・よくある質問・プライバシーポリシー</p><a class="text-link" id="privacy" href="support.html#privacy">サポートとプライバシーのご案内</a></div>
+    <div class="help-list"><a href="apps/nyanko-tarot.html">にゃんこタロット</a><a href="apps/omikuji.html">八雲の神託おみくじ</a><a href="apps/cosmic-commerce.html">宇宙通販アプリ</a><a href="apps/emoji-tap.html">絵文字タップゲーム</a></div>
+  </div></section>
+  <section class="wrap contact reveal" id="contact"><div><p class="eyebrow">Contact</p><h2>お問い合わせ</h2></div><div><p>作品やアプリについてのお問い合わせは、メールでお寄せください。</p><a class="email" href="mailto:support@akimakoubou.com">support@akimakoubou.com</a><button id="copy">メールアドレスをコピー</button><span role="status" id="copy-status"></span></div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="49" height="47"><span>あきま工房<small>AKIMA KOUBOU</small></span></a><a href="support.html">アプリサポート</a><a href="support.html#privacy">プライバシー</a><small>© Akima Koubou</small></div></footer>
+<dialog id="viewer" aria-labelledby="work-title"><button class="round close" aria-label="閉じる" autofocus><svg><use href="#plus"/></svg></button><div class="viewer-grid"><div class="image-area"><img alt="" id="view-photo"><div class="thumbs" role="group" aria-label="表示する画像"></div></div><div class="caption"><p class="eyebrow" id="work-kind"></p><h2 id="work-title"></h2><p id="work-text"></p><a class="text-link" id="work-link">使い方とサポート</a></div></div></dialog>
+</body></html>
